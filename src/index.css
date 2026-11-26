@@ -1,0 +1,53 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  font-family: 'Inter', sans-serif;
+
+  --bg-primary: #f5f6fa;
+  --bg-card: #ffffff;
+  --text-primary: #171a24;
+  --text-secondary: #626a79;
+  --accent: #6366f1;
+  --border-color: #e5e7eb;
+}
+
+.dark {
+  --bg-primary: #10131d;
+  --bg-card: #191e2b;
+  --text-primary: #f8fafc;
+  --text-secondary: #aab3c5;
+  --accent: #818cf8;
+  --border-color: #2b3242;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  text-decoration: none;
+}
+
+::selection {
+  background: var(--accent);
+  color: white;
+}
