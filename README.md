@@ -1,19 +1,100 @@
-# React + Vite
+# Charan Kumar | Software Engineer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Welcome to my personal developer portfolio! I'm Charan Kumar, a Computer Science graduate passionate about software engineering, Java Full Stack Development, and building practical web applications.
 
-Currently, two official plugins are available:
+This portfolio showcases my technical skills, education, projects, internship experience, and professional journey.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Live Portfolio
 
-## React Compiler
+[View My Portfolio]()
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## 👨‍💻 About Me
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+- Computer Science graduate specializing in AI & ML.
+- Interested in Java Full Stack and Software Development.
+- Strong foundation in Java, Data Structures and Algorithms, and SQL.
+- Familiar with backend development using Spring Boot and REST APIs.
+- Interested in building scalable and maintainable applications.
 
-## Expanding the Oxlint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+| Category | Technologies |
+|---|---|
+| Frontend | React.js, HTML5, CSS3, JavaScript |
+| Styling | Tailwind CSS |
+| Backend | Java, Spring Boot, REST APIs |
+| Database | SQL, MongoDB |
+| Tools | Git, GitHub, VS Code |
+| Libraries | Framer Motion, Lucide React |
+
+## ✨ Features
+
+- Modern and responsive user interface
+- Dark and light theme support
+- Smooth animations and transitions
+- Dedicated sections for skills, education, and projects
+- Professional experience and certifications
+- Direct contact and social profile links
+
+## 📂 Portfolio Sections
+
+- Home – Introduction and professional overview
+- About – Background and interests
+- Skills – Technical skills and technologies
+- Education – Academic qualifications
+- Projects – Selected development projects
+- Professional Experience – Internship and certifications
+- Contact – Connect with me
+
+## ⚙️ Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Charankumar852/charan-portfolio.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd charan-portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## 🏗️ Production Build
+
+To create a production build:
+
+```bash
+npm run build
+```
+
+To preview the production build:
+
+```bash
+npm run preview
+```
+
+## 📬 Connect With Me
+
+- **GitHub:** [Charankumar852](https://github.com/Charankumar852)
+- **LinkedIn:** [Charan Kumar](https://www.linkedin.com/in/charan-kumar-kasimkota-301308278/)
+
+---
+
+⭐ Thank you for visiting my portfolio repository!
+
+*Building, learning, and improving one project at a time.*
